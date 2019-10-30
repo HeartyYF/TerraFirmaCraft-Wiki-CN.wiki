@@ -5,7 +5,7 @@
  - [砧类](Anvil)
  - [焊接](Welding)
  - [桶类](Barrel)
- - [粘土塑性](Knapping)
+ - [粘土塑形](Knapping)
  - [耐火粘土塑形](Knapping)
  - [皮革塑形](Knapping)
  - [石子塑形](Stone-Knapping)
