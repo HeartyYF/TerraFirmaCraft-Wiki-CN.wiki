@@ -1,0 +1,11 @@
+- `Warming` 暖 1 - 80
+- `Hot` 热 80 - 210
+- `Very Hot` 灼热 210 - 480
+- `Faint Red` 淡红 480 - 580
+- `Dark Red` 暗红 580 - 730
+- `Bright Red` 亮红 730 - 930
+- `Orange` 橙 930 - 1100
+- `Yellow` 黄 1100 - 1300
+- `Yellow White` 黄白 1300 - 1400
+- `White` 白 1400 - 1500
+- `Brilliant White` 炽白 1500 - 
