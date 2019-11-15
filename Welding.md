@@ -9,4 +9,4 @@ Welding.removeRecipe(IItemStack output);
 Welding.removeRecipe(String registryName);
 ```
 
-与砧类配方相同，相同的原料规则适用于此处。原料必须是可锻造的（请参阅 [ItemRegistry](ItemRegistry) ，以注册物品的锻造性），并且不能堆叠。
+与砧类配方相同的原料规则适用于此处。原料必须是可锻造的（请参阅 [ItemRegistry](ItemRegistry) ，以注册物品的锻造性），并且不能堆叠。
