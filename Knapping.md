@@ -13,7 +13,7 @@
 
 pattern 含一到五个字符串。每一个输入的字符串都是矩阵的一行。空格表示玩家必须点击的位置，例如：
 ```
-小缸：
+小缸(Small Ceramic Vessel)：
 " XXX ",
 "XXXXX",
 "XXXXX",
@@ -21,7 +21,7 @@ pattern 含一到五个字符串。每一个输入的字符串都是矩阵的一
 " XXX "
 ```
 ```
-铸锭模具:
+铸锭模具(Ingot mold):
 "XXXX",
 "X  X",
 "X  X",
