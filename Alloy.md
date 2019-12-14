@@ -11,7 +11,7 @@ AlloyRecipeBuilder.addMetal(String input, double min, double max);
 AlloyRecipeBuilder.build();
 ```
 
-请参阅 [Metals](Metals) 部分以完整了解群峦传说的金属部分。
+请参阅 [金属](Metals) 部分以完整了解群峦传说的金属部分。
 
 示例脚本：
 ```zenscript
