@@ -12,8 +12,8 @@ StoneKnapping.removeRecipe(String registryName)
 岩石类别有：
 * sedimentary 沉积岩
 * metamorphic 变质岩
-* igneous_intrusive 侵入型火成岩
-* igneous_extrusive 喷出型火成岩
+* igneous_intrusive 侵入型岩浆岩
+* igneous_extrusive 喷出型岩浆岩
 
 示例脚本：
 
@@ -24,6 +24,6 @@ StoneKnapping.addRecipe("testrecipe", [<minecraft:stone_hoe>], ["all"], "     ",
 StoneKnapping.addRecipe("testrecipe2", [<minecraft:stone_hoe>], ["sedimentary"], "     ", "XXXX ");
 // 让沉积岩产出石锄头，而让变质岩产出石镐头。
 StoneKnapping.addRecipe("testrecipe3", [<minecraft:stone_hoe>, <minecraft:stone_pickaxe>], ["sedimentary", "metamorphic"], "     ", "XXXX ");
-// 只让侵入型火成岩和变质岩产出石锄头。
+// 只让侵入型岩浆岩和变质岩产出石锄头。
 StoneKnapping.addRecipe("testrecipe4", [<minecraft:stone_hoe>, <minecraft:stone_hoe>], ["igneous_intrusive", "metamorphic"], "     ", "XXXX ");
 ```
