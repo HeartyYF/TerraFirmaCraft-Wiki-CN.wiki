@@ -1,7 +1,11 @@
 一个配方生成器用于处理合金配方：
 ```zenscript
+// 将与合金相关的method导入你的脚本
+import mods.terrafirmacraft.Alloy;
+import mods.terrafirmacraft.AlloyRecipeBuilder;
+
 //获取指定金属的配方生成器
-Alloy.addAlloy(String metal);
+AlloyRecipeBuilder builder = Alloy.addAlloy(String metal);
 //从注册表中移除指定金属
 Alloy.removeAlloy(String metal);
 
