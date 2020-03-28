@@ -1,6 +1,8 @@
 # 塑形
 粘土，耐火粘土和皮革塑形的配方管理器工作起来别无二致。每一个都有三个用于处理配方的method：
 ```zenscript
+// 将与某一[塑形]相关的method导入你的脚本
+import mods.terrafirmacraft.[Knapping];
 // 添加含有给定参数的配方
 [Knapping].addRecipe(String registryName, IItemStack output, String... pattern)
 // 移除所有具有给定产物的配方
