@@ -1,6 +1,8 @@
 焊接配方管理器有三个用于处理配方的method：
 
 ```zenscript
+// 将与焊接相关的method导入你的脚本
+import mods.terrafirmacraft.Welding;
 // 添加含有给定参数的配方
 Welding.addRecipe(String registryName, IIngredient input1, IIngredient input2, IItemStack output, int minTier);
 // 移除所有具有给定产物的配方
