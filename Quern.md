@@ -1,4 +1,6 @@
 ```zenscript
+// 将与手推磨相关的method导入你的脚本
+import mods.terrafirmacraft.Quern;
 // 添加含有给定参数的配方
 Quern.addRecipe(String registryName, IIngredient input, IItemStack output)
 // 移除所有具有给定产物的配方
