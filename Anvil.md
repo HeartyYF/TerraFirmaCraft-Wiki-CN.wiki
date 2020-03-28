@@ -1,6 +1,8 @@
 有三个method用于处理砧类配方：
 
 ```zenscript
+// 将与砧类相关的method导入你的脚本
+import mods.terrafirmacraft.Anvil;
 // 添加含有给定参数的配方
 Anvil.addRecipe(String registryName, IIngredient input, IItemStack output, int minTier, String skillType, String... forgeRules);
 // 移除所有具有给定产物的配方
