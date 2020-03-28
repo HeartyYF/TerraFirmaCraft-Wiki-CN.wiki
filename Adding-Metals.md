@@ -1,5 +1,5 @@
 ### 总览
-By subscribing to `TFCRegistryEvent.RegisterPreBlock<Metal>`, addon mods are able to let TFC register all the required metal items, fluids, blocks, and inter-dependencies required to fully implement a metal. The addon is responsible for providing all the necessary resources in the `tfc` domain.
+通过订阅 `TFCRegistryEvent.RegisterPreBlock<Metal>`，拓展模组可以让群峦传说注册所需要的所有金属、流体、方块和完全发挥金属作用的内部依赖。拓展模组应提供所有在 `tfc` 空间下的资源文件。
 
 金属的几个主要属性会影响要注册的项目和方块：
 
@@ -15,7 +15,7 @@ By subscribing to `TFCRegistryEvent.RegisterPreBlock<Metal>`, addon mods are abl
  - 若该金属能用于制作工具和装备，包括这两者中的所有组件。
  - 例如：青铜是工具金属，铋反之。
 
-TFC will register the models for any items added automatically via this system. As such, if you expect to fit with TFC, you should provide the following resource files. In this case, `[metal]` should be replaced with the registry path name of the metal in question. (Note: the contents, textures, and organization can be changed if needed. This is just one way to provide all necessary resources. I have included recipes in with the resources, as in order for the metal to function identical to other TFC metals, they are necessary, however they aren't strictly necessary in order for the models to all resolve properly.)
+群峦传说将自动为所有通过该系统添加的物品注册模型。因此，如果你想使用群峦传说，则应提供以下的资源文件。在这些情况下，`[metal]` 应被替换为相关金属的注册路径名称。（注意：内容、材质和组织可以根据需要进行更改。这只是提供所有必要资源的一种方法，开发者们在资源中包含了一些配方，以使金属的功能与其他群峦传说金属相同，它们是必需的，但是要使模型全部正确解析，它们不是绝对必需的。）
 
 所有 JSON 文件都可在 [TFC Assets](https://github.com/TerraFirmaCraft/TFC-Assets) 找到，并在此之上修改。
 
