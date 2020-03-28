@@ -13,27 +13,27 @@ StoneKnapping.removeRecipe(String registryName)
 根据你正在塑形的石子所属于的不同岩石种类，它们给出不同的产物。默认地，这一区别仅体现在石质工具的不同岩石类别上，这体现为石质工具的不同耐久度。你可以使用这个管理器为不同的岩石类别添加不同的产物。
 
 岩石种类有：
-* chalk 白垩岩
-* granite 花岗岩
-* diorite 闪长岩
-* gabbro 辉长岩
-* shale 页岩
-* claystone 粘土岩
-* rocksalt 盐岩
-* limestone 石灰岩
-* conglomerate 砾岩
-* dolomite 白云岩
-* chert 硅质岩
-* rhyolite 流纹岩
-* basalt 玄武岩
-* andesite 安山岩
-* dacite 英安岩
-* quartzite 石英岩
-* slate 板岩
-* phyllite 千枚岩
-* schist 片岩
-* gneise 片麻岩
-* marble 大理岩
+* chalk - 白垩岩
+* granite - 花岗岩
+* diorite - 闪长岩
+* gabbro - 辉长岩
+* shale - 页岩
+* claystone - 粘土岩
+* rocksalt - 盐岩
+* limestone - 石灰岩
+* conglomerate - 砾岩
+* dolomite - 白云岩
+* chert - 硅质岩
+* rhyolite - 流纹岩
+* basalt - 玄武岩
+* andesite - 安山岩
+* dacite - 英安岩
+* quartzite - 石英岩
+* slate - 板岩
+* phyllite - 千枚岩
+* schist - 片岩
+* gneise - 片麻岩
+* marble - 大理岩
 
 示例脚本：
 ```zenscript
