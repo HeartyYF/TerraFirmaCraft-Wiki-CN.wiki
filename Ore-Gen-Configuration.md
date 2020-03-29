@@ -1,36 +1,36 @@
 # 鸽了
-TFC's ore generation is currently done using a JSON configuration based system. This can be customized by either addon makers, by providing their own ore generation files, or by pack makers. It is mostly meant to be used with TFC / addon added ores, however it can be used (in a limited sense) by other mod ores. (This will change in 1.15+, it will become much more similar + customizable to the Realistic Ore Veins mod)
+目前，群峦传说的矿石生成由一基于 JSON 配置的系统完成。无论是拓展作者还是整合包作者，他们都可以提供他们的矿石生成文件来自定义。它主要用于群峦传说或其拓展添加的矿石，但也（在一定意义上）可被其他模组使用。（在 1.15+ 版本中将被修改，会朝 Realistic Ore Veins 模组发展，与其更像、更可自定义）
 
-#### Files
+#### 文件
 
-TFC will look for any files in the `config/tfc/` directory (recursively) for ore generation. If there are none, a default one is generated. If you are noticing problems with ore generation, **check the log for messages**, as in most cases ore veins will output various errors if problems are present in the configuration.
+TFC将递归地在 `config/tfc/` 目录中查找所有文件以生成矿石。如果未发现任何文件，则使用默认值。如果注意到矿石生成的问题，请**检查日志**，因为在绝大多数情况下，如果配置中存在问题，矿脉将输出各种错误。
 
-Each file must be a valid `.json` file. If you're getting JSON parse errors, check the validity with a tool such as [JsonLint](https://jsonlint.com/).
+文件必须都是有效的 `.json` 文件。 如果遇到 JSON 解析错误，请使用 [JsonLint](https://jsonlint.com/) 之类的工具检查有效性。
 
-Each file may contain any number of veins. The structure must be as follows:
+每个文件可以包含任意数量的矿脉。结构必须如下：
 ```json
 {
-    "vein_name": { "... a vein object ..." },
-    "another_vein_name": { "... another vein object ..." },
+    "vein_name": { "... 某一矿脉对象 ..." },
+    "another_vein_name": { "... 另一矿脉对象 ..." },
     "..."
 }
 ```
 
-#### Vein Names
+#### 矿脉名称
 
-Each vein is named based on the absolute file path, joined to the vein name (in each JSON entry). These vein names must be unique. These are used for instance, in the `/findveins` command.
+矿脉应基于绝对文件路径命名，与矿脉名称（在每个 JSON 条目中）相连。这些矿脉名称必须唯一。例如，用于 `/findveins` 命令中。
 
-#### Vein Paramaters
+#### 矿脉参数
 
-Each vein object has a series of parameters that must be supplied:
- - `minimum_height`: This is the minimum Y level the vein is allowed to spawn ores at. Veins on the edge will be cut off below this level.
- - `maximum_height`: This is the maximum Y level that the vein is allowed to spawn ores at. Veins on the edge will be cut off above this level. This must be not be strictly smaller than `minimum_height`
- - `rarity`: This is the approximate rarity of the vein. It must be an positive integer. On average veins will spawn in 1 / `rarity` chunks.
- - `density`: This is the density of the vein. This is used as a modifier for each spawn location - it's not a percentage. It must be a non-negative integer. Higher density means more ores per vein, on average.
- - `width`: This is the width of the vein, approximately, in blocks.
- - `height`: This is the height of the vein, approximately, in blocks.
- - `shape`: This is the shape of the vein. It must be a string. Currently (this will be the case until at least 1.15+), valid shapes are `sphere`, or `cluster`. Cluster is a collection of spheres around a central spawn location. 
- - `base_rocks`: This is the list of rocks that the vein is allowed to spawn in. This may be rock names (e.g. `granite`), or [Rock Categories](#rock-categories) (e.g. `metamorphic`). A rock category indicates the vein can spawn in all rocks of that category.
+每一矿脉对象有一系列必须被提供的参数：
+ - `minimum_height`：允许生成矿石的最小 Y 值。在其之下的矿脉边缘将被切除。
+ - `maximum_height`：允许生成矿石的最大 Y 值。在其之上的矿脉边缘将被切除。严格不小于 `minimum_height`
+ - `rarity`：矿脉的近似稀有度。必须是正整数。平均而言，会有 1 / `rarity` 个区块生成矿脉。
+ - `density`：矿脉的密度。作为修正值作用于每个生成位置 - 不是百分比。必须是非负整数。平均而言，较高的密度意味着每条矿脉包含更多的矿石。
+ - `width`：矿脉的近似宽度，以方块为单位。This is the width of the vein, approximately, in blocks.
+ - `height`：矿脉的近似高度，以方块为单位。
+ - `shape`：矿脉的形状。必须是字符串。目前（直到至少 1.15+ 之后才会变化），有效的形状是 `sphere`（球状）和 `cluster`（簇状）。簇状是在中心生成位置周围的球状的集合。 
+ - `base_rocks`：矿脉生成的底岩列表，矿脉只能生成在这些岩石中。可以是岩石名称（例如，`granite` 花岗岩），或[岩石种类](#岩石种类)（例如，`metamorphic` 变质岩）。岩石种类表示矿脉可以在所有该种类的岩石中生成。
 
 In addition to the above, the vein must specify either and ore, or a block to spawn. An ore is used for TFC / TFC Addon ores, and will automatically use the ore of the stone that it spawns in. A block will spawn the same block regardless of stone type. That is, one of the following is required:
 
@@ -40,10 +40,10 @@ In addition to the above, the vein must specify either and ore, or a block to sp
 
 Additionaly, to specify the loose rock (indicator item, found with sticks and rocks above ground), a `loose` field must be given. This must be a string, where the value is the name of the ore, as it is registered with TFC, or, the item/block registry name (e.g. `minecraft:egg`). If you need to specify a metadata, add an integer field called `looseMeta` (yes, `M` is upper case) with the value you want (e.g `"looseMeta": 30`)
 
-#### Rock Categories
+#### 岩石种类
 
-Valid rock categories are `tfc:sedimentary`, `tfc:metamorphic`, `tfc:igneous_intrusive`, or `tfc:igneous_extrusive`, or any categories added by other mods (although this is highly unlikely and discouraged). They must be prefixed by the mod ID of the mod that added them. For examples, see the [default ore generation file](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.12.x/src/main/resources/assets/tfc/config/ore_spawn_data.json).
+有效的岩石种类有 `tfc:sedimentary`（沉积岩） `tfc:metamorphic`（变质岩） `tfc:igneous_intrusive`（侵入型岩浆岩） `tfc:igneous_extrusive`（喷出型岩浆岩）这四个群峦传说提供的种类，以及其他模组添加的种类（尽管这不太可能，也不鼓励这样）。必须以添加了它们的模组的 mod ID 为前缀。例见[默认矿石生成文件](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.12.x/src/main/resources/assets/tfc/config/ore_spawn_data.json)。
 
-#### Rocks
+#### 岩石
 
-Rocks are all the rock types added by TFC. These names must be prefixed by the mod ID of the mod that added them. They are always `lower_snake_case`. For examples, see the [default ore generation file](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.12.x/src/main/resources/assets/tfc/config/ore_spawn_data.json).
+岩石是所有群峦传说添加的岩石种类。必须以添加了它们的模组的 mod ID 为前缀。它们一定是 `小写_蛇型_命名法` （lower snake case）。例见[默认矿石生成文件](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.12.x/src/main/resources/assets/tfc/config/ore_spawn_data.json)。
