@@ -1,4 +1,3 @@
-# 鸽了
 目前，群峦传说的矿石生成由一基于 JSON 配置的系统完成。无论是拓展作者还是整合包作者，他们都可以提供他们的矿石生成文件来自定义。它主要用于群峦传说或其拓展添加的矿石，但也（在一定意义上）可被其他模组使用。（在 1.15+ 版本中将被修改，会朝 Realistic Ore Veins 模组发展，与其更像、更可自定义）
 
 #### 文件
@@ -27,18 +26,18 @@ TFC将递归地在 `config/tfc/` 目录中查找所有文件以生成矿石。�
  - `maximum_height`：允许生成矿石的最大 Y 值。在其之上的矿脉边缘将被切除。严格不小于 `minimum_height`
  - `rarity`：矿脉的近似稀有度。必须是正整数。平均而言，会有 1 / `rarity` 个区块生成矿脉。
  - `density`：矿脉的密度。作为修正值作用于每个生成位置 - 不是百分比。必须是非负整数。平均而言，较高的密度意味着每条矿脉包含更多的矿石。
- - `width`：矿脉的近似宽度，以方块为单位。This is the width of the vein, approximately, in blocks.
+ - `width`：矿脉的近似宽度，以方块为单位。
  - `height`：矿脉的近似高度，以方块为单位。
  - `shape`：矿脉的形状。必须是字符串。目前（直到至少 1.15+ 之后才会变化），有效的形状是 `sphere`（球状）和 `cluster`（簇状）。簇状是在中心生成位置周围的球状的集合。 
  - `base_rocks`：矿脉生成的底岩列表，矿脉只能生成在这些岩石中。可以是岩石名称（例如，`granite` 花岗岩），或[岩石种类](#岩石种类)（例如，`metamorphic` 变质岩）。岩石种类表示矿脉可以在所有该种类的岩石中生成。
 
-In addition to the above, the vein must specify either and ore, or a block to spawn. An ore is used for TFC / TFC Addon ores, and will automatically use the ore of the stone that it spawns in. A block will spawn the same block regardless of stone type. That is, one of the following is required:
+除了以上这些之外，矿脉必须指定要生成的矿石或方块。群峦传说或其拓展的矿石生成时将自动使用其底岩变体。矿石方块将产生相同的方块，与底岩类型无关。即，需要以下之一：
 
- - To specify an ore, a `ore` field must be given. This must be a string, where the value is the name of the ore, as it is registered with TFC. Take a look at the default TFC ore generation for ore names, although when in doubt, the ore is always `lower_snake_case`, and prefixed with the mod that added it (e.g. `tfc:native_copper`).
+ - 指定矿石时， `ore` 字段必须给定。必须是一字符串，值是矿石的名称，与其在群峦传说中注册的名称相同。请查看群峦传说默认矿石生成以查阅矿石名称。矿石必须是 `小写_蛇型_命名法`（lower snake case）并以添加了该矿石的模组为前缀（例如，`tfc:native_copper`）。
 
- - To specify an external block requires a `block` field and an optional `meta` (metadata) field. The `block` must be a string, specifying an exact block name (e.g. `minecraft:iron_ore`). If necessary, the `meta` field may be an integer in the closed interval `[0, 15]`, which will be used to get the correct block state based on the block and metadata. (If not provided, it defaults to `0`).
+ - 指定外部方块时，`block` 字段必须给定，`meta`（metadata，元数据）字段可选。`block` 必须是字符串，指定一确切的方块名称（例如，`minecraft:iron_ore`）。 如果需要，`meta` 字段可以是 `0 - 15` 之间的整数，该整数将用于获取正确的方块状态。（如果未提供，则默认为 `0`）。
 
-Additionaly, to specify the loose rock (indicator item, found with sticks and rocks above ground), a `loose` field must be given. This must be a string, where the value is the name of the ore, as it is registered with TFC, or, the item/block registry name (e.g. `minecraft:egg`). If you need to specify a metadata, add an integer field called `looseMeta` (yes, `M` is upper case) with the value you want (e.g `"looseMeta": 30`)
+另外，要指定零散岩石（loose rock，指示物，在地表可以和木棍和岩石一起找到），`loose` 字段必须给定。必须是一字符串，值是矿石的名称，与其在群峦传说中注册的名称相同，或，物品/方块的注册名（例如，`minecraft:egg`）。如果你需要指定一个元数据，添加一个名为 `looseMeta`（M是大写）的整数字段为你所需要的值（例如，`"looseMeta": 30`）。
 
 #### 岩石种类
 
