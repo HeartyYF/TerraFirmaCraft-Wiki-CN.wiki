@@ -1,6 +1,6 @@
-一个配方生成器用于处理合金配方：
+一个用于处理合金配方的配方生成器：
 ```zenscript
-// 将与合金相关的method导入你的脚本
+// 在你的脚本中导入合金方案
 import mods.terrafirmacraft.Alloy;
 import mods.terrafirmacraft.AlloyRecipeBuilder;
 
@@ -15,7 +15,7 @@ AlloyRecipeBuilder.addMetal(String input, double min, double max);
 AlloyRecipeBuilder.build();
 ```
 
-请参阅 [金属](Metals) 部分以完整了解群峦传说的金属部分。
+请参阅 [金属](Metals) 页面以完整了解群峦传说有关金属部分的内容。
 
 示例脚本：
 ```zenscript
