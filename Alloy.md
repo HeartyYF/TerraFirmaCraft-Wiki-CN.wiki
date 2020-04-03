@@ -1,6 +1,6 @@
 一个用于处理合金配方的配方生成器：
 ```zenscript
-// 在你的脚本中导入合金方案
+//将合金methods导入你的脚本
 import mods.terrafirmacraft.Alloy;
 import mods.terrafirmacraft.AlloyRecipeBuilder;
 
