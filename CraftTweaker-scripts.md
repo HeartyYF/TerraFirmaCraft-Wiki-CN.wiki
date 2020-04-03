@@ -1,4 +1,4 @@
-为了修改配方、物品的大小/热度/锻造功能，群峦传说向CraftTweaker脚本添加了hook。要这么做，你首先需要import `mods.terrafirmacraft.[配方类型]` 这么一个配方管理器。现在群峦传说的配方管理器如下：
+群峦传说向 CraftTweaker 脚本添加了 hook 以修改配方、物品的大小/热度/锻造功能。要这么做，你首先需要 import `mods.terrafirmacraft.[配方类型]` 这么一个配方管理器。现在群峦传说的配方管理器如下：
 
 * `Alloy` - 添加/移除合金配方。
 * `Anvil` - 添加砧类配方，需要温度和规则。
