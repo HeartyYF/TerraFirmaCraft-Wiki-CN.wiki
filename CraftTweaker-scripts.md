@@ -11,7 +11,7 @@
 * `ClayKnapping` - 添加粘土塑形配方。
 * `FireClayKnapping` - 添加耐火粘土塑形配方。
 * `LeatherKnapping` - 添加皮革塑形配方。
-* `StoneKnapping` - 添加石子塑形配方。与岩石类别（火成岩，变质岩等）一致。
+* `StoneKnapping` - 添加石子塑形配方。能根据岩石类别（火成岩，变质岩等）不同得到不同产物。
 
 用于热度，锻造和大小功能的三合一物品注册表：
 * `ItemRegistry`
