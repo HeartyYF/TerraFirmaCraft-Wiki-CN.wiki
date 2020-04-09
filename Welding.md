@@ -3,11 +3,11 @@
 ```zenscript
 // 将焊接配方管理器导入你的脚本
 import mods.terrafirmacraft.Welding;
-// 添加含有给定参数的配方
+// 添加含有给定参数的焊接配方
 Welding.addRecipe(String registryName, IIngredient input1, IIngredient input2, IItemStack output, int minTier);
 // 移除所有获得指定产物的焊接配方
 Welding.removeRecipe(IItemStack output);
-// 通过注册表名移除单个配方
+// 通过注册表名移除单个焊接配方
 Welding.removeRecipe(String registryName);
 ```
 
