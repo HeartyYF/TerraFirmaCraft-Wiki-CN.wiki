@@ -14,7 +14,7 @@ ItemRegistry.registerItemMetal(IIngredient input, String metal, int units, bool 
 //关于第二种写法：饱食度倍数：食物回复饱食度=食物饱食度*饱食度倍数；口渴值 1 = 1%；饱和度 1 = 5%群峦食物饱和度；腐烂时间1 = 21天（0同样为永不腐烂）；后五项营养均同群峦营养标准。
 //注：不带有食物属性的非群峦物品注册食品值可能无效
 ItemRegistry.registerFood(IIngredient input, float[] nutrients, float calories, float water, float decay);
-ItemRegistry.registerFood(IIngredient input,int 饱食度倍数,float 口渴值,float 饱和度,float 腐烂时间,float 谷物营养,float 水果营养,float 蔬菜营养,float 肉类营养,float 乳制品营养)
+ItemRegistry.registerFood(IIngredient input,int 饱食度倍数,float 口渴值,float 饱和度,float 腐烂时间,float 谷物营养,float 水果营养,float 蔬菜营养,float 肉类营养,float 乳制品营养);
 // 注册装备数据
 ItemRegistry.registerArmor(IIngredient input, float crushingModifier, float piercingModifier, float slashingModifier);
 // 将物品注册为篝火或木炭炉的燃料
