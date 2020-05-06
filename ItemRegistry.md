@@ -11,7 +11,7 @@ ItemRegistry.registerItemHeat(IIngredient input, float heatCapacity, float meltT
 // 若 canMelt 为 false，该物品将无法直接作为产物（例如，铁矿石需要锻铁炉/高炉）。
 ItemRegistry.registerItemMetal(IIngredient input, String metal, int units, bool canMelt);
 // 注册食品值（不用于群峦传说食物），优先级高于现有值。将 Decay 设置为 0 阻止腐烂。
-//关于第二种写法：饱食度倍数：食物回复饱食度=食物饱食度*饱食度倍数；口渴值 1 = 1%；饱和度 1 = 5%群峦食物饱和度；腐烂时间1 = 21天（0同样为永不腐烂）；后五项营养均同群峦营养标准。
+//关于第二种写法：饱食度倍数：食物回复饱食度=食物饱食度*饱食度倍数；口渴值 1 = 1%；饱和度 1 = 5%群峦食物饱和度；腐烂时间1 = 21天（0同样为永不腐烂,具体暂不明确）；后五项营养均同群峦营养标准。
 //注：不带有食物属性的非群峦物品注册食品值可能无效
 ItemRegistry.registerFood(IIngredient input, float[] nutrients, float calories, float water, float decay);
 ItemRegistry.registerFood(IIngredient input,int 饱食度倍数,float 口渴值,float 饱和度,float 腐烂时间,float 谷物营养,float 水果营养,float 蔬菜营养,float 肉类营养,float 乳制品营养);
